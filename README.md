@@ -1,63 +1,54 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="M. Aadhithya — contribution planet with orbital rings" />
-
-<img src="./assets/terminal.svg" width="100%" alt="Terminal intro" />
+<img src="./assets/hero.svg" width="100%" alt="M. Aadhithya — contribution year as planetary rings" />
 
 <img src="./assets/details.svg" width="100%" alt="Profile details" />
 
 </div>
 
-## 🏙️ The City I Built This Year
+## Contribution City
 
 <div align="center">
 
-<img src="./assets/city.svg" width="100%" alt="3D neon contribution city" />
+<img src="./assets/city.svg" width="100%" alt="3D contribution city — every cube is one day" />
+
+<sub>Every cube is one day of the last year. Height uses a square-root scale so one exceptional day does not flatten the rest. Gold marks the busiest days.</sub>
 
 </div>
 
-## 🐍 Signal Snake
+## Analytics
 
 <div align="center">
 
-<img src="./assets/snake.svg" width="100%" alt="Snake eating the contribution year" />
+<img src="./assets/analytics.svg" width="100%" alt="Contribution analytics — monthly, weekly rhythm, key stats" />
 
 </div>
 
-## 📡 Population
+## Stack
 
 <div align="center">
-
-<img src="./assets/signal.svg" width="100%" alt="Contribution signal and profile stats" />
-
-<img src="./assets/analytics.svg" width="100%" alt="Contribution analytics" />
-
-<img src="./assets/timeline.svg" width="100%" alt="The journey timeline" />
-
-</div>
-
-<div align="center">
-
-<img src="./assets/landmarks.svg" width="100%" alt="Landmarks — security, applied AI, quant, open source" />
 
 <img src="./assets/orbit.svg" width="100%" alt="Tech orbit" />
 
 </div>
 
-## 🌱 Open Source Journey
+## Journey
+
+<div align="center">
+
+<img src="./assets/timeline.svg" width="100%" alt="Journey timeline" />
+
+</div>
+
+## Open Source
 
 I contribute corrections, tests, and upgrades to established open-source projects.
 Merged contributions will be listed here as they land — real work, properly credited upstream.
 
-## ⚖️ Principles
-
-- Test before trusting
-- Preserve evidence, including failures
-- Keep private research and credentials private
-- Small, verified changes over big unverified ones
+**Principles:** test before trusting · preserve evidence, including failures · keep private research private · small, verified changes over big unverified ones
 
 <div align="center">
 
-<sub>Every animation is drawn from real GitHub data · M. Aadhithya</sub>
+<sub>Visuals generated from real GitHub contribution data · M. Aadhithya</sub>
 
 </div>
