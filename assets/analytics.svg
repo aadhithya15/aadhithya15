@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="490" viewBox="0 0 1200 490">
+<rect width="1200" height="490" rx="24" fill="#010a06"/><rect x="10" y="10" width="1180" height="470" rx="18" fill="none" stroke="#0a5c36"/>
+<text x="48" y="54" font-family="monospace" font-size="18" letter-spacing="5" fill="#00e676">📊 CONTRIBUTION ANALYTICS</text>
+<text x="48" y="84" font-family="monospace" font-size="15" fill="#7fbf9a">monthly towers · best month Sep 2026</text>
+<g><animateTransform attributeName="transform" type="translate" values="0 20;0 0" dur="1.3s" begin="0.00s" fill="freeze"/>
+        <polygon points="70,188.36363636363637 79,179.36363636363637 117,179.36363636363637 108,188.36363636363637" fill="#69f0ae"/>
+        <polygon points="108,188.36363636363637 117,179.36363636363637 117,321 108,330" fill="#00695c"/>
+        <rect x="70" y="188.36363636363637" width="38" height="141.63636363636363" fill="#00e676" opacity="0.76" stroke="#0a5c36"/>
+        <text x="89" y="172.36363636363637" text-anchor="middle" font-family="monospace" font-size="15" fill="#eafff2">28</text>
+        <text x="89" y="356" text-anchor="middle" font-family="monospace" font-size="13" fill="#7fbf9a">Dec 25</text></g><g><animateTransform attributeName="transform" type="translate" values="0 20;0 0" dur="1.3s" begin="0.09s" fill="freeze"/>
+        <polygon points="132,322.0 141,313.0 179,313.0 170,322.0" fill="#69f0ae"/>
+        <polygon points="170,322.0 179,313.0 179,321 170,330" fill="#00695c"/>
+        <rect x="132" y="322.0" width="38" height="8.0" fill="#00e676" opacity="0.35" stroke="#0a5c36"/>
+        <text x="151" y="306.0" text-anchor="middle" font-family="monospace" font-size="15" fill="#eafff2">0</text>
+        <text x="151" y="356" text-anchor="middle" font-family="monospace" font-size="13" fill="#7fbf9a">Jan</text></g><g><animateTransform attributeName="transform" type="translate" values="0 20;0 0" dur="1.3s" begin="0.18s" fill="freeze"/>
+        <polygon points="194,322.0 203,313.0 241,313.0 232,322.0" fill="#69f0ae"/>
+        <polygon points="232,322.0 241,313.0 241,321 232,330" fill="#00695c"/>
+        <rect x="194" y="322.0" width="38" height="8.0" fill="#00e676" opacity="0.35" stroke="#0a5c36"/>
+        <text x="213" y="306.0" text-anchor="middle" font-family="monospace" font-size="15" fill="#eafff2">0</text>
+        <text x="213" y="356" text-anchor="middle" font-family="monospace" font-size="13" fill="#7fbf9a">Feb</text></g><g><animateTransform attributeName="transform" type="translate" values="0 20;0 0" dur="1.3s" begin="0.27s" fill="freeze"/>
+        <polygon points="256,322.0 265,313.0 303,313.0 294,322.0" fill="#69f0ae"/>
+        <polygon points="294,322.0 303,313.0 303,321 294,330" fill="#00695c"/>
+        <rect x="256" y="322.0" width="38" height="8.0" fill="#00e676" opacity="0.35" stroke="#0a5c36"/>
+        <text x="275" y="306.0" text-anchor="middle" font-family="monospace" font-size="15" fill="#eafff2">0</text>
+        <text x="275" y="356" text-anchor="middle" font-family="monospace" font-size="13" fill="#7fbf9a">Mar</text></g><g><animateTransform attributeName="transform" type="translate" values="0 20;0 0" dur="1.3s" begin="0.36s" fill="freeze"/>
+        <polygon points="318,322.0 327,313.0 365,313.0 356,322.0" fill="#69f0ae"/>
+        <polygon points="356,322.0 365,313.0 365,321 356,330" fill="#00695c"/>
+        <rect x="318" y="322.0" width="38" height="8.0" fill="#00e676" opacity="0.35" stroke="#0a5c36"/>
+        <text x="337" y="306.0" text-anchor="middle" font-family="monospace" font-size="15" fill="#eafff2">0</text>
+        <text x="337" y="356" text-anchor="middle" font-family="monospace" font-size="13" fill="#7fbf9a">Apr</text></g><g><animateTransform attributeName="transform" type="translate" values="0 20;0 0" dur="1.3s" begin="0.45s" fill="freeze"/>
+        <polygon points="380,322.0 389,313.0 427,313.0 418,322.0" fill="#69f0ae"/>
+        <polygon points="418,322.0 427,313.0 427,321 418,330" fill="#00695c"/>
+        <rect x="380" y="322.0" width="38" height="8.0" fill="#00e676" opacity="0.35" stroke="#0a5c36"/>
+        <text x="399" y="306.0" text-anchor="middle" font-family="monospace" font-size="15" fill="#eafff2">0</text>
+        <text x="399" y="356" text-anchor="middle" font-family="monospace" font-size="13" fill="#7fbf9a">May</text></g><g><animateTransform attributeName="transform" type="translate" values="0 20;0 0" dur="1.3s" begin="0.54s" fill="freeze"/>
+        <polygon points="442,322.0 451,313.0 489,313.0 480,322.0" fill="#69f0ae"/>
+        <polygon points="480,322.0 489,313.0 489,321 480,330" fill="#00695c"/>
+        <rect x="442" y="322.0" width="38" height="8.0" fill="#00e676" opacity="0.35" stroke="#0a5c36"/>
+        <text x="461" y="306.0" text-anchor="middle" font-family="monospace" font-size="15" fill="#eafff2">0</text>
+        <text x="461" y="356" text-anchor="middle" font-family="monospace" font-size="13" fill="#7fbf9a">Jun</text></g><g><animateTransform attributeName="transform" type="translate" values="0 20;0 0" dur="1.3s" begin="0.63s" fill="freeze"/>
+        <polygon points="504,322.0 513,313.0 551,313.0 542,322.0" fill="#69f0ae"/>
+        <polygon points="542,322.0 551,313.0 551,321 542,330" fill="#00695c"/>
+        <rect x="504" y="322.0" width="38" height="8.0" fill="#00e676" opacity="0.35" stroke="#0a5c36"/>
+        <text x="523" y="306.0" text-anchor="middle" font-family="monospace" font-size="15" fill="#eafff2">0</text>
+        <text x="523" y="356" text-anchor="middle" font-family="monospace" font-size="13" fill="#7fbf9a">Jul</text></g><g><animateTransform attributeName="transform" type="translate" values="0 20;0 0" dur="1.3s" begin="0.72s" fill="freeze"/>
+        <polygon points="566,279.04545454545456 575,270.04545454545456 613,270.04545454545456 604,279.04545454545456" fill="#69f0ae"/>
+        <polygon points="604,279.04545454545456 613,270.04545454545456 613,321 604,330" fill="#00695c"/>
+        <rect x="566" y="279.04545454545456" width="38" height="50.95454545454546" fill="#00e676" opacity="0.48" stroke="#0a5c36"/>
+        <text x="585" y="263.04545454545456" text-anchor="middle" font-family="monospace" font-size="15" fill="#eafff2">9</text>
+        <text x="585" y="356" text-anchor="middle" font-family="monospace" font-size="13" fill="#7fbf9a">Aug</text></g><g><animateTransform attributeName="transform" type="translate" values="0 20;0 0" dur="1.3s" begin="0.81s" fill="freeze"/>
+        <polygon points="628,112.0 637,103.0 675,103.0 666,112.0" fill="#69f0ae"/>
+        <polygon points="666,112.0 675,103.0 675,321 666,330" fill="#00695c"/>
+        <rect x="628" y="112.0" width="38" height="218.0" fill="#ffd54f" opacity="1.00" stroke="#0a5c36"/>
+        <text x="647" y="96.0" text-anchor="middle" font-family="monospace" font-size="15" fill="#eafff2">44</text>
+        <text x="647" y="356" text-anchor="middle" font-family="monospace" font-size="13" fill="#7fbf9a">Sep</text></g><g><animateTransform attributeName="transform" type="translate" values="0 20;0 0" dur="1.3s" begin="0.90s" fill="freeze"/>
+        <polygon points="690,288.5909090909091 699,279.5909090909091 737,279.5909090909091 728,288.5909090909091" fill="#69f0ae"/>
+        <polygon points="728,288.5909090909091 737,279.5909090909091 737,321 728,330" fill="#00695c"/>
+        <rect x="690" y="288.5909090909091" width="38" height="41.40909090909091" fill="#00e676" opacity="0.45" stroke="#0a5c36"/>
+        <text x="709" y="272.5909090909091" text-anchor="middle" font-family="monospace" font-size="15" fill="#eafff2">7</text>
+        <text x="709" y="356" text-anchor="middle" font-family="monospace" font-size="13" fill="#7fbf9a">Oct</text></g><g><animateTransform attributeName="transform" type="translate" values="0 20;0 0" dur="1.3s" begin="0.99s" fill="freeze"/>
+        <polygon points="752,322.0 761,313.0 799,313.0 790,322.0" fill="#69f0ae"/>
+        <polygon points="790,322.0 799,313.0 799,321 790,330" fill="#00695c"/>
+        <rect x="752" y="322.0" width="38" height="8.0" fill="#00e676" opacity="0.35" stroke="#0a5c36"/>
+        <text x="771" y="306.0" text-anchor="middle" font-family="monospace" font-size="15" fill="#eafff2">0</text>
+        <text x="771" y="356" text-anchor="middle" font-family="monospace" font-size="13" fill="#7fbf9a">Nov</text></g><g><animateTransform attributeName="transform" type="translate" values="0 20;0 0" dur="1.3s" begin="1.08s" fill="freeze"/>
+        <polygon points="814,307.6818181818182 823,298.6818181818182 861,298.6818181818182 852,307.6818181818182" fill="#69f0ae"/>
+        <polygon points="852,307.6818181818182 861,298.6818181818182 861,321 852,330" fill="#00695c"/>
+        <rect x="814" y="307.6818181818182" width="38" height="22.318181818181817" fill="#00e676" opacity="0.39" stroke="#0a5c36"/>
+        <text x="833" y="291.6818181818182" text-anchor="middle" font-family="monospace" font-size="15" fill="#eafff2">3</text>
+        <text x="833" y="356" text-anchor="middle" font-family="monospace" font-size="13" fill="#7fbf9a">Dec 26</text></g>
+<rect x="70" y="330" width="800" height="3" fill="#00e676" opacity=".7"/>
+<text x="930" y="84" font-family="monospace" font-size="15" fill="#7fbf9a">weekly rhythm</text>
+<text x="930" y="128" font-family="monospace" font-size="15" fill="#7fbf9a">Mon</text>
+        <rect x="982" y="112" width="180" height="20" rx="10" fill="#063d24"/>
+        <rect x="982" y="112" width="47" height="20" rx="10" fill="#00e676"><animate attributeName="width" values="8;47" dur="1.6s" begin="0.00s" fill="freeze"/></rect>
+        <text x="1037" y="128" font-family="monospace" font-size="14" fill="#eafff2">9</text><text x="930" y="166" font-family="monospace" font-size="15" fill="#7fbf9a">Tue</text>
+        <rect x="982" y="150" width="180" height="20" rx="10" fill="#063d24"/>
+        <rect x="982" y="150" width="178" height="20" rx="10" fill="#ffd54f"><animate attributeName="width" values="8;178" dur="1.6s" begin="0.12s" fill="freeze"/></rect>
+        <text x="1168" y="166" font-family="monospace" font-size="14" fill="#eafff2">39</text><text x="930" y="204" font-family="monospace" font-size="15" fill="#7fbf9a">Wed</text>
+        <rect x="982" y="188" width="180" height="20" rx="10" fill="#063d24"/>
+        <rect x="982" y="188" width="34" height="20" rx="10" fill="#00e676"><animate attributeName="width" values="8;34" dur="1.6s" begin="0.24s" fill="freeze"/></rect>
+        <text x="1024" y="204" font-family="monospace" font-size="14" fill="#eafff2">6</text><text x="930" y="242" font-family="monospace" font-size="15" fill="#7fbf9a">Thu</text>
+        <rect x="982" y="226" width="180" height="20" rx="10" fill="#063d24"/>
+        <rect x="982" y="226" width="73" height="20" rx="10" fill="#00e676"><animate attributeName="width" values="8;73" dur="1.6s" begin="0.36s" fill="freeze"/></rect>
+        <text x="1063" y="242" font-family="monospace" font-size="14" fill="#eafff2">15</text><text x="930" y="280" font-family="monospace" font-size="15" fill="#7fbf9a">Fri</text>
+        <rect x="982" y="264" width="180" height="20" rx="10" fill="#063d24"/>
+        <rect x="982" y="264" width="34" height="20" rx="10" fill="#00e676"><animate attributeName="width" values="8;34" dur="1.6s" begin="0.48s" fill="freeze"/></rect>
+        <text x="1024" y="280" font-family="monospace" font-size="14" fill="#eafff2">6</text><text x="930" y="318" font-family="monospace" font-size="15" fill="#7fbf9a">Sat</text>
+        <rect x="982" y="302" width="180" height="20" rx="10" fill="#063d24"/>
+        <rect x="982" y="302" width="69" height="20" rx="10" fill="#00e676"><animate attributeName="width" values="8;69" dur="1.6s" begin="0.60s" fill="freeze"/></rect>
+        <text x="1059" y="318" font-family="monospace" font-size="14" fill="#eafff2">14</text><text x="930" y="356" font-family="monospace" font-size="15" fill="#7fbf9a">Sun</text>
+        <rect x="982" y="340" width="180" height="20" rx="10" fill="#063d24"/>
+        <rect x="982" y="340" width="17" height="20" rx="10" fill="#00e676"><animate attributeName="width" values="8;17" dur="1.6s" begin="0.72s" fill="freeze"/></rect>
+        <text x="1007" y="356" font-family="monospace" font-size="14" fill="#eafff2">2</text><rect x="70" y="386" width="188" height="72" rx="14" fill="#02120b" stroke="#0a5c36"/><text x="90" y="428" font-family="monospace" font-size="30" font-weight="800" fill="#00e676">91</text><text x="90" y="450" font-family="monospace" font-size="13" fill="#7fbf9a">contributions</text><rect x="275" y="386" width="188" height="72" rx="14" fill="#02120b" stroke="#0a5c36"/><text x="295" y="428" font-family="monospace" font-size="30" font-weight="800" fill="#00e676">21</text><text x="295" y="450" font-family="monospace" font-size="13" fill="#7fbf9a">active days</text><rect x="480" y="386" width="188" height="72" rx="14" fill="#02120b" stroke="#0a5c36"/><text x="500" y="428" font-family="monospace" font-size="30" font-weight="800" fill="#00e676">27</text><text x="500" y="450" font-family="monospace" font-size="13" fill="#7fbf9a">best day</text><rect x="685" y="386" width="188" height="72" rx="14" fill="#02120b" stroke="#0a5c36"/><text x="705" y="428" font-family="monospace" font-size="30" font-weight="800" fill="#00e676">4d</text><text x="705" y="450" font-family="monospace" font-size="13" fill="#7fbf9a">longest streak</text>
+<rect x="910" y="386" width="242" height="72" rx="14" fill="#02120b" stroke="#ffd54f"/>
+<text x="930" y="428" font-family="monospace" font-size="22" font-weight="800" fill="#ffd54f">★ 2025-12-30</text>
+<text x="930" y="450" font-family="monospace" font-size="13" fill="#7fbf9a">best day · 27 contributions</text>
+</svg>

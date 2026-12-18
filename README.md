@@ -4,6 +4,8 @@
 
 <img src="./assets/terminal.svg" width="100%" alt="Terminal intro" />
 
+<img src="./assets/details.svg" width="100%" alt="Profile details" />
+
 </div>
 
 ## 🏙️ The City I Built This Year
@@ -27,6 +29,10 @@
 <div align="center">
 
 <img src="./assets/signal.svg" width="100%" alt="Contribution signal and profile stats" />
+
+<img src="./assets/analytics.svg" width="100%" alt="Contribution analytics" />
+
+<img src="./assets/timeline.svg" width="100%" alt="The journey timeline" />
 
 </div>
 
