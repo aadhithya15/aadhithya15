@@ -2,7 +2,7 @@
 
 <img src="./assets/hero.svg" width="100%" alt="M. Aadhithya — contribution year as planetary rings" />
 
-<img src="./assets/details.svg" width="100%" alt="Profile details" />
+<img src="./assets/details-v2.svg" width="100%" alt="Profile details" />
 
 </div>
 
@@ -36,7 +36,7 @@
 
 <div align="center">
 
-<img src="./assets/timeline.svg" width="100%" alt="Journey timeline" />
+<img src="./assets/timeline-v2.svg" width="100%" alt="Journey timeline" />
 
 </div>
 
