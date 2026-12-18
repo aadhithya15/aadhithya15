@@ -51,7 +51,7 @@
 | 3 | [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade) | Trading systems |
 | 4 | [polakowo/vectorbt](https://github.com/polakowo/vectorbt) | Quant backtesting |
 | 5 | [ranaroussi/quantstats](https://github.com/ranaroussi/quantstats) | Quant analytics |
-| 6 | [pallets/flask](https://github.com/pallets/flask) | Web core |
+| 6 | [encode/httpx](https://github.com/encode/httpx) | HTTP client core |
 | 7 | [pytest-dev/pytest](https://github.com/pytest-dev/pytest) | Testing core |
 
 <sub>Active contribution portfolio · merged PRs will be listed here as they land</sub>
