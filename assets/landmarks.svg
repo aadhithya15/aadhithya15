@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<rect width="1200" height="300" rx="24" fill="#010a06"/><rect x="10" y="10" width="1180" height="280" rx="18" fill="none" stroke="#0a5c36"/>
+<text x="40" y="40" font-family="monospace" font-size="17" letter-spacing="5" fill="#00e676">🧭 LANDMARKS</text>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="4s" repeatCount="indefinite"/>
+        <rect x="40" y="52" width="264" height="196" rx="20" fill="#02120b" stroke="#0a5c36"/>
+        <rect x="40" y="52" width="264" height="6" rx="3" fill="#00e676" opacity=".8"/>
+        <text x="66" y="112" font-size="38">🛡</text>
+        <text x="66" y="150" font-family="monospace" font-size="19" font-weight="700" letter-spacing="2" fill="#eafff2">SECURITY</text>
+        <text x="66" y="176" font-family="monospace" font-size="16" fill="#7fbf9a">Python security tools</text><text x="66" y="202" font-family="monospace" font-size="16" fill="#7fbf9a">secure software</text></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="5s" repeatCount="indefinite"/>
+        <rect x="328" y="52" width="264" height="196" rx="20" fill="#02120b" stroke="#0a5c36"/>
+        <rect x="328" y="52" width="264" height="6" rx="3" fill="#00e676" opacity=".8"/>
+        <text x="354" y="112" font-size="38">🤖</text>
+        <text x="354" y="150" font-family="monospace" font-size="19" font-weight="700" letter-spacing="2" fill="#eafff2">APPLIED AI</text>
+        <text x="354" y="176" font-family="monospace" font-size="16" fill="#7fbf9a">ML pipelines</text><text x="354" y="202" font-family="monospace" font-size="16" fill="#7fbf9a">research workflows</text></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="6s" repeatCount="indefinite"/>
+        <rect x="616" y="52" width="264" height="196" rx="20" fill="#02120b" stroke="#0a5c36"/>
+        <rect x="616" y="52" width="264" height="6" rx="3" fill="#00e676" opacity=".8"/>
+        <text x="642" y="112" font-size="38">📈</text>
+        <text x="642" y="150" font-family="monospace" font-size="19" font-weight="700" letter-spacing="2" fill="#eafff2">QUANT</text>
+        <text x="642" y="176" font-family="monospace" font-size="16" fill="#7fbf9a">Backtesting discipline</text><text x="642" y="202" font-family="monospace" font-size="16" fill="#7fbf9a">test isolation</text></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="7s" repeatCount="indefinite"/>
+        <rect x="904" y="52" width="264" height="196" rx="20" fill="#02120b" stroke="#0a5c36"/>
+        <rect x="904" y="52" width="264" height="6" rx="3" fill="#00e676" opacity=".8"/>
+        <text x="930" y="112" font-size="38">🌱</text>
+        <text x="930" y="150" font-family="monospace" font-size="19" font-weight="700" letter-spacing="2" fill="#eafff2">OPEN SOURCE</text>
+        <text x="930" y="176" font-family="monospace" font-size="16" fill="#7fbf9a">Real fixes, tests</text><text x="930" y="202" font-family="monospace" font-size="16" fill="#7fbf9a">merged upstream</text></g></svg>

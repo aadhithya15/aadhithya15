@@ -20,12 +20,11 @@
 
 </div>
 
-## 🧭 Landmarks
+<div align="center">
 
-- **Cyber security tooling** — Python security tools, secure software practices
-- **Applied AI systems** — ML pipelines, backends, evidence-based research workflows
-- **Quant research infrastructure** — backtesting discipline, test isolation, reproducibility
-- **Open source** — real corrections, tests, and documentation for established projects
+<img src="./assets/landmarks.svg" width="100%" alt="Landmarks — security, applied AI, quant, open source" />
+
+</div>
 
 ## 🛠️ Stack
 
