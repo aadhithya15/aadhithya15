@@ -40,6 +40,24 @@
 
 </div>
 
+## Open Source Portfolio
+
+<div align="center">
+
+| # | Project | Focus |
+|---|---|---|
+| 1 | [pypa/pip-audit](https://github.com/pypa/pip-audit) | Python dependency security |
+| 2 | [PyCQA/bandit](https://github.com/PyCQA/bandit) | Python security scanning |
+| 3 | [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade) | Trading systems |
+| 4 | [polakowo/vectorbt](https://github.com/polakowo/vectorbt) | Quant backtesting |
+| 5 | [ranaroussi/quantstats](https://github.com/ranaroussi/quantstats) | Quant analytics |
+| 6 | [pallets/flask](https://github.com/pallets/flask) | Web core |
+| 7 | [pytest-dev/pytest](https://github.com/pytest-dev/pytest) | Testing core |
+
+<sub>Active contribution portfolio · merged PRs will be listed here as they land</sub>
+
+</div>
+
 ## Open Source
 
 I contribute corrections, tests, and upgrades to established open-source projects.
