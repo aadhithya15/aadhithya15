@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="M. Aadhithya — profile signal" />
+<img src="./assets/hero.svg" width="100%" alt="M. Aadhithya — contribution planet with orbital rings" />
+
+<img src="./assets/terminal.svg" width="100%" alt="Terminal intro" />
 
 </div>
 
@@ -8,7 +10,15 @@
 
 <div align="center">
 
-<img src="./assets/city.svg" width="100%" alt="Contribution city — every tower is one week of contributions" />
+<img src="./assets/city.svg" width="100%" alt="3D neon contribution city" />
+
+</div>
+
+## 🐍 Signal Snake
+
+<div align="center">
+
+<img src="./assets/snake.svg" width="100%" alt="Snake eating the contribution year" />
 
 </div>
 
@@ -24,20 +34,7 @@
 
 <img src="./assets/landmarks.svg" width="100%" alt="Landmarks — security, applied AI, quant, open source" />
 
-</div>
-
-## 🛠️ Stack
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-02120b?style=for-the-badge&logo=python&logoColor=00e676)
-![JavaScript](https://img.shields.io/badge/JavaScript-02120b?style=for-the-badge&logo=javascript&logoColor=00e676)
-![Flask](https://img.shields.io/badge/Flask-02120b?style=for-the-badge&logo=flask&logoColor=00e676)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-02120b?style=for-the-badge&logo=scikitlearn&logoColor=00e676)
-![pandas](https://img.shields.io/badge/pandas-02120b?style=for-the-badge&logo=pandas&logoColor=00e676)
-![Git](https://img.shields.io/badge/Git-02120b?style=for-the-badge&logo=git&logoColor=00e676)
-![GitHub](https://img.shields.io/badge/GitHub-02120b?style=for-the-badge&logo=github&logoColor=00e676)
-![Supabase](https://img.shields.io/badge/Supabase-02120b?style=for-the-badge&logo=supabase&logoColor=00e676)
+<img src="./assets/orbit.svg" width="100%" alt="Tech orbit" />
 
 </div>
 
@@ -55,6 +52,6 @@ Merged contributions will be listed here as they land — real work, properly cr
 
 <div align="center">
 
-<sub>Contribution city generated from live GitHub data · M. Aadhithya</sub>
+<sub>Every animation is drawn from real GitHub data · M. Aadhithya</sub>
 
 </div>
