@@ -10,9 +10,9 @@
 
 <div align="center">
 
-<img src="./assets/city.svg" width="100%" alt="3D contribution city — every cube is one day" />
+<img src="./assets/city.svg" width="100%" alt="3D contribution city — every tower is one week" />
 
-<sub>Every cube is one day of the last year. Height uses a square-root scale so one exceptional day does not flatten the rest. Gold marks the busiest days.</sub>
+<sub>Every tower is one week of the last year. Height uses a square-root scale so one exceptional week does not flatten the rest. Gold marks the busiest week.</sub>
 
 </div>
 
