@@ -1,28 +1,31 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:02120b,50:063d24,100:00c853&height=220&section=header&text=M.%20Aadhithya&fontSize=52&fontColor=ccffdd&fontAlignY=38&desc=CSE%20(Cyber%20Security)%20%7C%20Applied%20AI%20%7C%20Quant%20Research%20Systems&descSize=17&descAlignY=58" width="100%" alt="M. Aadhithya banner" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=00E676&center=true&vCenter=true&width=720&lines=Building+disciplined+research+systems;Contributing+to+open+source%2C+one+merged+PR+at+a+time;Test+before+trusting+%E2%80%94+preserve+the+evidence" alt="Typing intro" />
+<img src="./assets/hero.svg" width="100%" alt="M. Aadhithya — profile signal" />
 
 </div>
 
-## 🟢 Profile Signal
+## 🏙️ The City I Built This Year
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=aadhithya15&show_icons=true&theme=dark&bg_color=02120b&title_color=00e676&icon_color=00e676&text_color=ccffdd&border_color=0a5c36&hide_border=false" height="165" alt="GitHub stats" />
-<img src="https://streak-stats.demolab.com?user=aadhithya15&theme=dark&background=02120b&border=0a5c36&stroke=00e676&ring=00e676&fire=00e676&currStreakNum=ccffdd&sideNums=ccffdd&currStreakLabel=00e676&sideLabels=ccffdd&dates=7fbf9a" height="165" alt="Contribution streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aadhithya15&bg_color=02120b&color=00e676&line=00e676&point=ccffdd&area=true&area_color=063d24&hide_border=false&border_color=0a5c36" width="98%" alt="Contribution activity graph" />
+<img src="./assets/city.svg" width="100%" alt="Contribution city — every tower is one week of contributions" />
 
 </div>
 
-## 🧭 What I Work On
+## 📡 Population
+
+<div align="center">
+
+<img src="./assets/signal.svg" width="100%" alt="Contribution signal and profile stats" />
+
+</div>
+
+## 🧭 Landmarks
 
 - **Cyber security tooling** — Python security tools, secure software practices
-- **Applied AI systems** — ML pipelines, backends, and evidence-based research workflows
+- **Applied AI systems** — ML pipelines, backends, evidence-based research workflows
 - **Quant research infrastructure** — backtesting discipline, test isolation, reproducibility
-- **Open source** — real corrections, tests, and documentation for projects I learn from
+- **Open source** — real corrections, tests, and documentation for established projects
 
 ## 🛠️ Stack
 
@@ -53,6 +56,6 @@ Merged contributions will be listed here as they land — real work, properly cr
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c853,50:063d24,100:02120b&height=110&section=footer" width="100%" alt="Footer" />
+<sub>Contribution city generated from live GitHub data · M. Aadhithya</sub>
 
 </div>
